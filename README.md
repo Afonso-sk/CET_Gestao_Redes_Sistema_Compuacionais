@@ -1,4 +1,4 @@
-# 👨‍💻 Portefólio | Gestão de Redes e Sistemas Computacionais
+# Portefólio | Gestão de Redes e Sistemas Computacionais
 
 ## Bem-vindo ao meu portefólio técnico!
 
