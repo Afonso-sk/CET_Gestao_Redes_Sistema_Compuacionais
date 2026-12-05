@@ -42,6 +42,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
 ### 🖧 Servidores e Serviços
+- Servidores Active Directory
 - Servidores DHCP
 - Servidor DNS
 - Servidor IIS
