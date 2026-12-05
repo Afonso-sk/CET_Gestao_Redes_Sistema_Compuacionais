@@ -17,7 +17,7 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Modelação de Bases de Dados Relacionais
 - Montagem e Configuração de Equipamentos Informáticos
 - Manutenção preventiva e corretiva dos equipamentos informáticos
-- Planeamento e Instalação de Redes Locais
+- Planeamento e Instalação de Redes Locais - LAN
 - Sistemas Operativos
 - Administração de Redes e Sistemas
 - Programação
