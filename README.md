@@ -15,39 +15,53 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 ## 🛠️ Competências e Áreas Técnicas
 
 ### 🗄️ Bases de Dados
-- Modelação de Bases de Dados Relacionais
-- Modelos Entidade-Relacionamento
-- Estruturação de tabelas e relacionamentos
-- MySQL Workbench
+- Modelação de bases de dados relacionais
+- Criação de estruturas de bases de dados
+- Programação em SQL
+- Administração de servidores de bases de dados
 
 ### 🖥️ Hardware e Sistemas Informáticos
+- Montagem e configuração de equipamentos informáticos
 - Identificação de componentes de hardware
-- Montagem de equipamentos informáticos
-- Configuração de equipamentos
+- Manutenção preventiva e corretiva
 - Diagnóstico e resolução de problemas técnicos
-- Manutenção preventiva e corretiva dos equipamentos
 
 ### 🌐 Redes de Computadores
-- Planeamento de Redes Locais (LAN)
-- Infraestruturas de redes
-- Equipamentos ativos e passivos
-- Endereçamento IP
-- Switches e Routers
+- Planeamento e instalação de redes locais (LAN)
+- Configuração de equipamentos ativos e passivos
+- Gestão de conectividade e segurança
+- Administração de redes
+- Orçamentação de intervenções técnicas
 
 ### 💻 Sistemas Operativos
-- Instalação de sistemas operativos
-- Configuração de ambientes informáticos
-- Administração básica de sistemas
+- Instalação e configuração de sistemas Linux
+- Instalação e configuração de sistemas Windows
+- Sistemas operativos de cliente e servidor
+- Administração de sistemas operativos
 
-### 👨‍💻 Programação
+### 🖧 Administração de Servidores e Serviços
+- Administração de servidores
+- Configuração de serviços de rede
+- Administração de servidores de correio eletrónico
+- Administração de servidores de bases de dados
+
+### 👨‍💻 Programação e Desenvolvimento
 - Desenvolvimento de algoritmos
 - Programação estruturada
 - Programação orientada a objetos
+- Desenvolvimento de projetos computacionais
 
-### 🔧 Ferramentas de Desenvolvimento
-- Git
-- GitHub
-- GitHub Desktop
+### 🔐 Segurança Informática
+- Segurança de redes e sistemas
+- Normas de segurança no setor informático
+- Proteção de infraestruturas informáticas
+
+### 📊 Comunicação e Ferramentas Digitais
+- Ferramentas digitais de produtividade e colaboração
+- Comunicação profissional no setor informático
+- Inglês técnico
+- Documentação técnica e apresentação de projetos
+
 
 
 ## 💻 Ferramentas e Tecnologias
