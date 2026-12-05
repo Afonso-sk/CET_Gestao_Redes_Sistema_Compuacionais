@@ -34,10 +34,10 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Orçamentação de intervenções técnicas
 
 ### 💻 Sistemas Operativos
-- Instalação e configuração de sistemas Linux
-- Instalação e configuração de sistemas Windows
-- Sistemas operativos de cliente e servidor
-- Administração de sistemas operativos
+- Instalação e configuração de Ubuntu 24.04 LTS
+- Instalação e configuração de Windows 11 Pro
+- Instalação e configuração de Windows Server 2025
+- Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
 ### 🖧 Administração de Servidores e Serviços
 - Administração de servidores
@@ -47,14 +47,14 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 
 ### 👨‍💻 Programação e Desenvolvimento
 - Desenvolvimento de algoritmos
-- Programação estruturada
+- Programação estruturada - C++
 - Programação orientada a objetos
 - Desenvolvimento de projetos computacionais
 
 ### 🔐 Segurança Informática
 - Segurança de redes e sistemas
-- Normas de segurança no setor informático
-- Proteção de infraestruturas informáticas
+- Normas de segurança no setor informático 
+- Proteção de Dados - RGPD
 
 ### 📊 Comunicação e Ferramentas Digitais
 - Ferramentas digitais de produtividade e colaboração
@@ -62,13 +62,36 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Inglês técnico
 - Documentação técnica e apresentação de projetos
 
-
-
 ## 💻 Ferramentas e Tecnologias
 
+### 🗄️ Bases de Dados
 - MySQL Workbench
-- Packet Tracer
-- Git |GitHub | GitHub Desktop
+- MySQL Server
+
+### 🌐 Redes e Infraestruturas
+- Cisco Packet Tracer
+
+### 🖥️ Virtualização
+- Hyper-v
+- VirtualBox
+- VMware
+
+### 🖧 Servidores e Serviços
+- Servidores DHCP
+- Servidor DNS
+- Servidor IIS
+- Serviços de rede
+- Serviços de correio eletrónico
+
+### 🔧 Desenvolvimento e Controlo de Versões
+- Git
+- GitHub
+- GitHub Desktop
+
+### 📊 Produtividade e Colaboração
+- Ferramentas digitais de produtividade
+- Ferramentas de colaboração e comunicação
+
 
 ## 📂 Projetos Desenvolvidos
 
