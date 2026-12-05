@@ -21,17 +21,16 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Modelação de bases de dados relacionais
 - Criação de estruturas de bases de dados
 
-
 ### 🖥️ Hardware e Sistemas Informáticos
-- Montagem e configuração de equipamentos informáticos
 - Identificação de componentes de hardware
+- Montagem e configuração de equipamentos informáticos
 - Criação de Cópias de Segurança | Backup
 - Diagnóstico e resolução de problemas técnicos
 - Manutenção preventiva e corretiva
 
 ### 🌐 Redes de Computadores
 - Planeamento e instalação de redes locais (LAN)
-- Configuração de equipamentos ativos e passivos
+- Configuração de equipamentos ativos e passivos de rede
 - Gestão de conectividade e segurança
 - Administração de redes
 - Orçamentação de intervenções técnicas
@@ -86,7 +85,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Configuração de Switches e Routers
 - Testes de conectividade (Ping)
 - Configuração de Servidor DHCP e VLANs
-- Criar rotas estáticas e dinâmicas
+- Criação de rotas estáticas e dinâmicas
 
 ### 🖥️ Virtualização
 - Hyper-v
