@@ -42,12 +42,14 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
 ### 🖧 Servidores e Serviços - Windows Server
-- Serviços de domínio Active Directory - AD DS
+- Serviços de domínio Active Directory - AD DS (Active Directory Domain Service)
 - Servidores DHCP
 - Servidor DNS
-- Serviços de ficheiro e armazenazenamento
-- Serviços de impressão e documentos
-- Instalação de Servidor IIS
+- Gestão de ficheiro e permissões
+- Gestão de utilizadores e grupos
+- Politicas de Grupos (GPO)
+- Segurança e backups
+- Servidor IIS
 
 ### 🖧 Servidores e Serviços - Ubuntu Server
 - Instalação de 
