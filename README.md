@@ -39,6 +39,13 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Instalação e configuração de Windows Server 2025
 - Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
+  ### 🖧 Servidores e Serviços
+- Servidores DHCP
+- Servidor DNS
+- Servidor IIS
+- Serviços de rede
+- Serviços de correio eletrónico
+
 ### 🖧 Administração de Servidores e Serviços
 - Administração de servidores
 - Configuração de serviços de rede
@@ -81,13 +88,6 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Hyper-v
 - VirtualBox
 - VMware
-
-### 🖧 Servidores e Serviços
-- Servidores DHCP
-- Servidor DNS
-- Servidor IIS
-- Serviços de rede
-- Serviços de correio eletrónico
 
 ### 🔧 Desenvolvimento e Controlo de Versões
 - Git
