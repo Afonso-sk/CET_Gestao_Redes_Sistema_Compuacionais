@@ -70,6 +70,12 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 
 ### 🌐 Redes e Infraestruturas
 - Cisco Packet Tracer
+- Simulação de redes LAN
+- Configuração de endereçamento IP
+- Configuração de Switches e Routers
+- Testes de conectividade (Ping)
+- Configuração de Servidor DHCP e VLANs
+- Criar rotas estáticas e dinâmicas
 
 ### 🖥️ Virtualização
 - Hyper-v
