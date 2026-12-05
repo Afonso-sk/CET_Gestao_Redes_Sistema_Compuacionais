@@ -14,13 +14,41 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 
 ## 🛠️ Competências e Áreas Técnicas
 
+### 🗄️ Bases de Dados
 - Modelação de Bases de Dados Relacionais
-- Montagem e Configuração de Equipamentos Informáticos
-- Manutenção preventiva e corretiva dos equipamentos informáticos
-- Planeamento e Instalação de Redes Locais - LAN
-- Sistemas Operativos
-- Administração de Redes e Sistemas
-- Programação
+- Modelos Entidade-Relacionamento
+- Estruturação de tabelas e relacionamentos
+- MySQL Workbench
+
+### 🖥️ Hardware e Sistemas Informáticos
+- Identificação de componentes de hardware
+- Montagem de equipamentos informáticos
+- Configuração de equipamentos
+- Diagnóstico e resolução de problemas técnicos
+- Manutenção preventiva e corretiva dos equipamentos
+
+### 🌐 Redes de Computadores
+- Planeamento de Redes Locais (LAN)
+- Infraestruturas de redes
+- Equipamentos ativos e passivos
+- Endereçamento IP
+- Switches e Routers
+
+### 💻 Sistemas Operativos
+- Instalação de sistemas operativos
+- Configuração de ambientes informáticos
+- Administração básica de sistemas
+
+### 👨‍💻 Programação
+- Desenvolvimento de algoritmos
+- Programação estruturada
+- Programação orientada a objetos
+
+### 🔧 Ferramentas de Desenvolvimento
+- Git
+- GitHub
+- GitHub Desktop
+
 
 ## 💻 Ferramentas e Tecnologias
 
