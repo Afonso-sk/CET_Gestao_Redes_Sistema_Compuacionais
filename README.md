@@ -1,6 +1,6 @@
 # 👨‍💻 Portefólio | Gestão de Redes e Sistemas Computacionais
 
-Bem-vindo ao meu portefólio técnico!
+Bem-vindo ao meu portefólio técnico.
 
 Sou formando do **CET — Técnico Especialista em Gestão de Redes e Sistemas Computacionais**, onde estou a desenvolver competências nas área de Administração de Sistemas, Administração de Redes, Segurança de Redes, HelpDesk e muito mais
 
