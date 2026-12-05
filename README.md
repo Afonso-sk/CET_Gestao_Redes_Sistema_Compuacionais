@@ -25,9 +25,8 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 ## 💻 Ferramentas e Tecnologias
 
 - MySQL Workbench
-- MySQL
-- Git
-- GitHub | GitHub Desktop
+- Packet Tracer
+- Git |GitHub | GitHub Desktop
 
 ## 📂 Projetos Desenvolvidos
 
