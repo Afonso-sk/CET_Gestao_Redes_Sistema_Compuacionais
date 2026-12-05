@@ -16,6 +16,7 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 
 - Modelação de Bases de Dados Relacionais
 - Montagem e Configuração de Equipamentos Informáticos
+- Manutenção preventiva e corretiva dos equipamentos informáticos
 - Planeamento e Instalação de Redes Locais
 - Sistemas Operativos
 - Administração de Redes e Sistemas
@@ -26,13 +27,12 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - MySQL Workbench
 - MySQL
 - Git
-- GitHub
-- GitHub Desktop
+- GitHub | GitHub Desktop
 
 ## 📂 Projetos Desenvolvidos
 
 | Projeto | Área | Estado |
-|---|---|---|
+|-----------------------------------------|----------------|-----------|
 | Modelação de Bases de Dados Relacionais | Bases de Dados | Concluído |
 | Montagem e Configuração de Equipamentos | Hardware | Concluído |
 | Planeamento e Instalação de Redes Locais | Redes | Concluído |
