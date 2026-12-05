@@ -51,15 +51,12 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Segurança e backups
 - Servidor IIS
 
-### 🖧 Servidores e Serviços - Ubuntu Server
-- Instalação de 
+### 🖧 Servidores e Serviços - Ubuntu Server 26.04.1 LTS
+- 
 
 
 ### 🖧 Administração de Servidores e Serviços
-- Administração de servidores
-- Configuração de serviços de rede
-- Administração de servidores de correio eletrónico
-- Administração de servidores de bases de dados
+- 
 
 ### 👨‍💻 Programação e Desenvolvimento
 - Desenvolvimento de algoritmos
@@ -73,10 +70,8 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Proteção de Dados - RGPD
 
 ### 📊 Comunicação e Ferramentas Digitais
-- Ferramentas digitais de produtividade e colaboração
 - Comunicação profissional no setor informático
 - Inglês técnico
-- Documentação técnica e apresentação de projetos
 
 ## 💻 Ferramentas e Tecnologias
 
@@ -98,7 +93,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - VirtualBox
 - VMware
 
-### 🔧 Desenvolvimento e Controlo de Versões
+### 🔧 Controlo de Versões
 - Git
 - GitHub
 - GitHub Desktop
