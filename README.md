@@ -11,6 +11,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 
 - **Curso:** Técnico Especialista em Gestão de Redes e Sistemas Computacionais
 - **Modalidade:** CET
+- **Local : Centro de Formação Profissional de Mazagão - IEFP 
 - **Período:** 2026–2027
 
 ## 🛠️ Competências e Áreas Técnicas
