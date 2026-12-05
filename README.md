@@ -39,7 +39,7 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Instalação e configuração de Windows Server 2025
 - Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
-  ### 🖧 Servidores e Serviços
+### 🖧 Servidores e Serviços
 - Servidores DHCP
 - Servidor DNS
 - Servidor IIS
