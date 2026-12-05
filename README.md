@@ -41,7 +41,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Instalação e configuração de Windows Server 2025
 - Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
-### 🖧 Servidores e Serviços - Windows Server
+### 🖧 Servidores e Serviços - Windows Server 2025
 - Serviços de domínio Active Directory - AD DS (Active Directory Domain Service)
 - Servidores DHCP
 - Servidor DNS
