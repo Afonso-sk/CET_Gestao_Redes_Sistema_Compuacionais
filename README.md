@@ -99,13 +99,54 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 - Ferramentas de colaboração e comunicação
 
 
-## 📂 Projetos Desenvolvidos
+## 📂 Projetos e trabalhos Desenvolvidos
 
-| Projeto | Área | Estado |
-|-----------------------------------------|----------------|-----------|
-| Modelação de Bases de Dados Relacionais | Bases de Dados | Concluído |
-| Montagem e Configuração de Equipamentos | Hardware | Concluído |
-| Planeamento e Instalação de Redes Locais | Redes | Concluído |
+### 🗄️ Projeto 01 — Modelação de Bases de Dados Relacionais
+**UC00602 | MySQL Workbench**
+
+- Desenvolvimento de modelos de bases de dados relacionais.
+- Identificação de entidades, atributos e relacionamentos.
+- Estruturação de tabelas.
+
+**Estado:** Concluído
+
+---
+
+### 🖥️ Projeto 02 — Montagem e Configuração de Equipamentos Informáticos
+**UC00628 | Hardware**
+
+- Identificação de componentes informáticos.
+- Montagem de equipamentos.
+- Configuração e testes de funcionamento.
+
+**Estado:** Concluído
+
+---
+
+### 🌐 Projeto 03 — Planeamento e Instalação de Redes Locais
+**UC00631 | Cisco Packet Tracer**
+
+- Planeamento de infraestruturas de redes locais.
+- Simulação de topologias de rede.
+- Configuração de equipamentos de rede.
+- Testes de conectividade.
+
+**Estado:** Concluído
+
+---
+
+### 🚀 Projetos Futuros
+
+Ao longo do CET serão adicionados novos projetos
+nas áreas de:
+
+- Administração de sistemas Linux e Windows.
+- Configuração de servidores.
+- Administração de redes.
+- Serviços de rede e correio eletrónico.
+- Programação e bases de dados.
+- Segurança informática.
+
 
 ## 🎯 Objetivos
 
