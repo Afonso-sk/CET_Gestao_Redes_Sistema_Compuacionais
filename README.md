@@ -25,8 +25,9 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 ### 🖥️ Hardware e Sistemas Informáticos
 - Montagem e configuração de equipamentos informáticos
 - Identificação de componentes de hardware
-- Manutenção preventiva e corretiva
+- Criação de Cópias de Segurança | Backup
 - Diagnóstico e resolução de problemas técnicos
+- Manutenção preventiva e corretiva
 
 ### 🌐 Redes de Computadores
 - Planeamento e instalação de redes locais (LAN)
