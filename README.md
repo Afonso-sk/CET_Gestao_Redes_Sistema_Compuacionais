@@ -1,10 +1,11 @@
 # 👨‍💻 Portefólio | Gestão de Redes e Sistemas Computacionais
 
-Bem-vindo ao meu portefólio técnico.
+## Bem-vindo ao meu portefólio técnico!
 
-Sou formando do **CET - Técnico Especialista em Gestão de Redes e Sistemas Computacionais**, onde estou a desenvolver competências nas área de Administração de Sistemas, Administração de Redes, Segurança de Redes, HelpDesk e muito mais
+Sou formando do CET – Técnico Especialista em Gestão de Redes e Sistemas Computacionais, onde estou a desenvolver e consolidar competências nas áreas de Administração de Sistemas, Administração de Redes, Segurança de Redes, HelpDesk e Tecnologias de Informação.
 
-Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquiridos ao longo da minha formação.
+Este repositório reúne os meus projetos, trabalhos práticos, experiências e conhecimentos adquiridos ao longo da minha formação, refletindo a minha evolução técnica, capacidade de aprendizagem e interesse pelo mundo das tecnologias.
+
 
 ## 🎓 Formação
 
@@ -15,10 +16,10 @@ Este repositório reúne os projetos, trabalhos práticos e conhecimentos adquir
 ## 🛠️ Competências e Áreas Técnicas
 
 ### 🗄️ Bases de Dados
+- Levantamento de requisitos
 - Modelação de bases de dados relacionais
 - Criação de estruturas de bases de dados
-- Programação em SQL
-- Administração de servidores de bases de dados
+
 
 ### 🖥️ Hardware e Sistemas Informáticos
 - Montagem e configuração de equipamentos informáticos
@@ -150,7 +151,7 @@ nas áreas de:
 
 ## 🎯 Objetivos
 
-Continuar a desenvolver competências técnicas e práticas nas áreas de redes informáticas, administração de sistemas, infraestrutura tecnológica e segurança informática.
+O meu objetivo é aplicar os conhecimentos adquiridos em situações práticas, desenvolver novas competências e construir um percurso profissional sólido na área das Tecnologias de Informação (IT).
 
 ## 🔗 Contactos
 
