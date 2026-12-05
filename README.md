@@ -14,34 +14,34 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - **Local** : Centro de Formação Profissional de Mazagão - IEFP 
 - **Período:** 2026–2027
 
-## 🛠️ Competências e Áreas Técnicas
+## Competências e Áreas Técnicas
 
-### 🗄️ Bases de Dados
+### Bases de Dados
 - Levantamento de requisitos
 - Modelação de bases de dados relacionais
 - Criação de estruturas de bases de dados
 
-### 🖥️ Hardware e Sistemas Informáticos
+### Hardware e Sistemas Informáticos
 - Identificação de componentes de hardware
 - Montagem e configuração de equipamentos informáticos
 - Criação de Cópias de Segurança | Backup
 - Diagnóstico e resolução de problemas técnicos
 - Manutenção preventiva e corretiva
 
-### 🌐 Redes de Computadores
+### Redes de Computadores
 - Planeamento e instalação de redes locais (LAN)
 - Configuração de equipamentos ativos e passivos de rede
 - Gestão de conectividade e segurança
 - Administração de redes
 - Orçamentação de intervenções técnicas
 
-### 💻 Sistemas Operativos
+### Sistemas Operativos
 - Instalação e configuração de Ubuntu 24.04 LTS
 - Instalação e configuração de Windows 11 Pro
 - Instalação e configuração de Windows Server 2025
 - Instalação e configuração de Ubuntu Server 26.04.1 LTS
 
-### 🖧 Servidores e Serviços - Windows Server 2025
+### Servidores e Serviços - Windows Server 2025
 - Serviços de domínio Active Directory - AD DS (Active Directory Domain Service)
 - Servidores DHCP
 - Servidor DNS
@@ -51,35 +51,35 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Segurança e backups
 - Servidor IIS
 
-### 🖧 Servidores e Serviços - Ubuntu Server 26.04.1 LTS
+### Servidores e Serviços - Ubuntu Server 26.04.1 LTS
 - 
 
 
-### 🖧 Administração de Servidores e Serviços
+### Administração de Servidores e Serviços
 - 
 
-### 👨‍💻 Programação e Desenvolvimento
+### Programação e Desenvolvimento
 - Desenvolvimento de algoritmos
 - Programação estruturada - C++
 - Programação orientada a objetos
 - Desenvolvimento de projetos computacionais
 
-### 🔐 Segurança Informática
+### Segurança Informática
 - Segurança de redes e sistemas
 - Normas de segurança no setor informático 
 - Proteção de Dados - RGPD
 
-### 📊 Comunicação e Ferramentas Digitais
+### Comunicação e Ferramentas Digitais
 - Comunicação profissional no setor informático
 - Inglês técnico
 
-## 💻 Ferramentas e Tecnologias
+## Ferramentas e Tecnologias
 
-### 🗄️ Bases de Dados
+### Bases de Dados
 - MySQL Workbench
 - MySQL Server
 
-### 🌐 Redes e Infraestruturas
+### Redes e Infraestruturas
 - Cisco Packet Tracer
 - Simulação de redes LAN
 - Configuração de endereçamento IP
@@ -88,22 +88,22 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Configuração de Servidor DHCP e VLANs
 - Criação de rotas estáticas e dinâmicas
 
-### 🖥️ Virtualização
+### Virtualização
 - Hyper-v
 - VirtualBox
 - VMware
 
-### 🔧 Controlo de Versões
+### Controlo de Versões
 - Git
 - GitHub
 - GitHub Desktop
 
-### 📊 Produtividade e Colaboração
+### Produtividade e Colaboração
 - Ferramentas digitais de produtividade
 - Ferramentas de colaboração e comunicação
 
 
-## 🎯 Objetivos
+## Objetivos
 
 O meu objetivo é aplicar os conhecimentos adquiridos em situações práticas, desenvolver novas competências e construir um percurso profissional sólido na área das Tecnologias de Informação (IT).
 
