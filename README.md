@@ -1,1 +1,1 @@
-#Gestão de Redes e Sistemas Computacionais
+#CET_Gestao_Redes_e_Sistemas_Computacionais
