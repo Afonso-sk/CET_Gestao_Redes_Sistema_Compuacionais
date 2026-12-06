@@ -32,9 +32,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 ### Redes de Computadores
 - Planeamento e instalação de redes locais (LAN)
 - Configuração de equipamentos ativos e passivos de rede
-- Gestão de conectividade e segurança
-- Administração de redes
-- Orçamentação de intervenções técnicas
+
 
 ### Sistemas Operativos
 - Instalação e configuração de Ubuntu 24.04 LTS
