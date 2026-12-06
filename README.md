@@ -20,7 +20,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Levantamento de requisitos
 - Modelação de bases de dados relacionais
 - Diagrama de Entidade e Relação (DER)
-- Criação de estruturas de bases de dados
+  
 
 ### Hardware e Sistemas Informáticos
 - Identificação de componentes de hardware
@@ -69,7 +69,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Proteção de Dados - RGPD
 
 ### Comunicação e Ferramentas Digitais
-- Comunicação profissional no setor informático
+- Comunicação profissional de língua portuguesa no setor informático
 - Inglês técnico
 
 ## Ferramentas e Tecnologias
