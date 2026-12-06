@@ -19,6 +19,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 ### Bases de Dados
 - Levantamento de requisitos
 - Modelação de bases de dados relacionais
+- Diagrama de Entidade e Relação (DER)
 - Criação de estruturas de bases de dados
 
 ### Hardware e Sistemas Informáticos
