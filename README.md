@@ -2,7 +2,7 @@
 
 ## Bem-vindo ao meu portefólio técnico!
 
-Sou formando do CET – Técnico Especialista em Gestão de Redes e Sistemas Computacionais, onde estou a desenvolver e consolidar competências nas áreas de Administração de Sistemas, Administração de Redes, Segurança de Redes, HelpDesk e Tecnologias de Informação.
+Sou formando do CET – Técnico/Especialista em Gestão de Redes e Sistemas Computacionais, onde estou a desenvolver e consolidar competências nas áreas de Administração de Sistemas, Administração de Redes, Segurança de Redes, HelpDesk e Tecnologias de Informação.
 
 Este repositório reúne os meus projetos, trabalhos práticos, experiências e conhecimentos adquiridos ao longo da minha formação, refletindo a minha evolução técnica, capacidade de aprendizagem e interesse pelo mundo das tecnologias.
 
@@ -19,7 +19,8 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 ### Bases de Dados
 - Levantamento de requisitos
 - Modelação de bases de dados relacionais
-- Criação de estruturas de bases de dados
+- Diagrama de Entidade e Relação (DER)
+  
 
 ### Hardware e Sistemas Informáticos
 - Identificação de componentes de hardware
@@ -31,9 +32,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 ### Redes de Computadores
 - Planeamento e instalação de redes locais (LAN)
 - Configuração de equipamentos ativos e passivos de rede
-- Gestão de conectividade e segurança
-- Administração de redes
-- Orçamentação de intervenções técnicas
+
 
 ### Sistemas Operativos
 - Instalação e configuração de Ubuntu 24.04 LTS
@@ -70,7 +69,7 @@ Este repositório reúne os meus projetos, trabalhos práticos, experiências e 
 - Proteção de Dados - RGPD
 
 ### Comunicação e Ferramentas Digitais
-- Comunicação profissional no setor informático
+- Comunicação profissional de língua portuguesa no setor informático
 - Inglês técnico
 
 ## Ferramentas e Tecnologias
